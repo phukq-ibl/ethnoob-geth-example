@@ -12,6 +12,6 @@
   "dependencies": {
     "leveldown": "^5.1.0",
     "levelup": "^4.0.1",
-    "rlp": "^2.2.3"
+    "rlp": "^2.2.7"
   }
 }
